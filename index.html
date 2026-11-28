@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>mdtable · tidy tables</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="aurora" aria-hidden="true"></div>
+<main class="shell">
+<header><div class="brand"><span class="logo"><i></i><i></i><i></i><i></i></span><div><h1>mdtable</h1><p>Paste a table, get it clean</p></div></div>
+<button id="theme" aria-label="Toggle theme"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button></header>
+<section class="cols">
+<div class="card"><div class="bar"><h3>Input <span id="kind"></span></h3><div class="tools"><button class="chip" id="tr">Transpose</button><button class="chip" id="pretty">Align</button></div></div>
+<textarea id="src" spellcheck="false"></textarea></div>
+<div class="card"><div class="bar"><div class="seg" id="fmt"><button data-f="md" class="on">Markdown</button><button data-f="csv">CSV</button><button data-f="json">JSON</button><button data-f="html">HTML</button></div><button class="chip" id="copy">Copy</button></div>
+<pre id="out"></pre></div>
+</section>
+<div class="card prev"><div class="bar"><h3>Preview <span>click a header to sort</span></h3></div><div class="scroll"><table id="pv"></table></div></div>
+</main><script type="module" src="app.js"></script></body></html>

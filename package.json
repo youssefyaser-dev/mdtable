@@ -1,0 +1,1 @@
+{ "name": "mdtable", "version": "1.0.0", "description": "Paste CSV, TSV, JSON or a messy Markdown table and get a clean aligned table back, with sort, transpose and HTML/JSON/CSV export.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8825" }, "license": "MIT" }
